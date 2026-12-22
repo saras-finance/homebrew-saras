@@ -1,8 +1,8 @@
 cask "saras-ui-db" do
-  version "0.9.8d-0.1.2"
-  sha256 "4d23a649e8517328e07c39c8ad7818ba00fe7f2467b2c28c14e1a791ded133b9"
+  version "26.24.0"
+  sha256 "93e85525253f7f79bd010e7ea392d06934f7660fc5785b7eb95572b233f75885"
 
-  url "https://publicassets.sarasfinance.com/artefacts/sarasOnPremAgent/v0.9.8d-0.1.2/darwin_arm64/saras-ui-db.dmg"
+  url "https://publicassets.sarasfinance.com/artefacts/sarasOnPremAgent/26.24.0/darwin_arm64/saras-ui-db.dmg"
   name "Saras OnPrem Agent DuckDB"
   desc "Saras OnPrem Agent Desktop UI with DuckDB"
   homepage "https://sarasfinance.com"
